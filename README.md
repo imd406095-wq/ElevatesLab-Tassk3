@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Book Management REST API
 
 A beginner-friendly REST API built with Node.js and Express. It stores books in memory (no database required).
@@ -48,3 +49,6 @@ The server runs at `http://localhost:3000`.
 - Data is stored in an in-memory array.
 - Books reset to the original sample list whenever the server restarts.
 - Send `Content-Type: application/json` when sending POST or PUT requests.
+=======
+# ElevatesLab-Tassk3
+>>>>>>> 5fdfdeac0d5b3d8ab9bb9a948a0e517d812b906c
